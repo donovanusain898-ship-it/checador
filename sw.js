@@ -1,7 +1,7 @@
 // Guarda la app en la tablet para que abra aunque falle el internet.
 // Siempre intenta bajar la versión más nueva primero.
-const CACHE = 'checador-v3';
-const ARCHIVOS = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+const CACHE = 'checador-v4';
+const ARCHIVOS = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'logo.webp',
   'lib/firebase-app-compat.js', 'lib/firebase-auth-compat.js', 'lib/firebase-firestore-compat.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));
